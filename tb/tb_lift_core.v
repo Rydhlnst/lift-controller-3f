@@ -411,11 +411,33 @@ module tb_lift_core;
         // di lantai 1 arah turun: layani kabin1 + turun1, ke 0, naik ke 1 (hall naik), ke 2
         expect_stops("T12 semua tombol: 1, 0, 1, 2", 4, {2'd2, 2'd1, 2'd0, 2'd1});
 
-        // ---- T13 reset asinkron di tengah perjalanan ----
+        // ---- T12b door_hold saat IDLE membuka pintu tanpa bergerak ----
+        clear_log;
+        n_state[S_MOVE_UP] = 0; n_state[S_MOVE_DN] = 0;
+        @(negedge clk); door_hold = 1'b1;
+        @(negedge clk); door_hold = 1'b0;
+        check(door_open && floor == 2, "T12b door_hold saat diam membuka pintu");
+        wait_idle(300);
+        expect_stops("T12b pintu dibuka di lantai 2 tanpa permintaan", 1, {2'd2});
+        check(n_state[S_MOVE_UP] == 0 && n_state[S_MOVE_DN] == 0,
+              "T12b motor tidak bergerak");
+
+        // ---- T12c door_hold tidak menghentikan lift yang sedang lewat ----
+        clear_log;
         press_car(0);
-        wait_state(S_MOVE_DN, -1, 300);
+        wait_state(S_MOVE_DN, 2, 200);
+        @(negedge clk); door_hold = 1'b1;
+        wait_state(S_DOOR_OPEN, 0, 500);
+        wait_cycles(5);
+        door_hold = 1'b0;
+        wait_idle(300);
+        expect_stops("T12c lewat lantai 1 walau door_hold ditahan", 1, {2'd0});
+
+        // ---- T13 reset asinkron di tengah perjalanan ----
+        press_car(2);
+        wait_state(S_MOVE_UP, -1, 300);
         #3 rst_n = 1'b0;
-        #1 check(state_dbg == S_IDLE && floor == 0 && !motor_dn && car_lamp == 0,
+        #1 check(state_dbg == S_IDLE && floor == 0 && !motor_up && car_lamp == 0,
                  "T13 reset asinkron langsung mengembalikan ke kondisi awal");
         @(negedge clk); rst_n = 1'b1;
         floor_q = 2'd0;

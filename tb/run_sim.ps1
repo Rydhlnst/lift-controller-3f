@@ -31,5 +31,16 @@ foreach ($r in $runs) {
     }
 }
 
+# Wrapper FPGA Basys 3 (core + debounce + tick + 7-segment)
+Write-Host "##### basys3 wrapper #####"
+$fpga = @("fpga\debounce.v", "fpga\tick_gen.v", "fpga\sevenseg_mux.v", "fpga\lift_basys3_top.v")
+& iverilog -g2005 -Wall -o "tb\sim_basys3.vvp" @src @fpga "tb\tb_lift_basys3.v"
+if ($LASTEXITCODE -ne 0) { Write-Host "COMPILE FAILED"; $failed++ }
+else {
+    $log = & vvp -n "tb\sim_basys3.vvp"
+    $log | ForEach-Object { Write-Host $_ }
+    if (-not ($log -match "^TEST PASSED")) { $failed++ }
+}
+
 if ($failed -eq 0) { Write-Host "SEMUA SIMULASI PASSED"; exit 0 }
 else { Write-Host "$failed konfigurasi GAGAL"; exit 1 }

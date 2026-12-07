@@ -1,0 +1,168 @@
+### seragam-1/mnt seed=1
+PERF rate=1/min lobby=0% seed=1 durasi=60 menit
+PERF penumpang=54 selesai=54
+PERF AWT=2.9 s  maxW=13.1 s  tunggu>60s=0
+PERF ATT=7.0 s  AJT=9.9 s  maxJ=21.4 s
+PERF throughput=54.0 org/jam  berhenti=107  jarak=126 lantai  motor=7.0%  pintu=11.9%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-1/mnt seed=2
+PERF rate=1/min lobby=0% seed=2 durasi=60 menit
+PERF penumpang=63 selesai=63
+PERF AWT=2.9 s  maxW=15.7 s  tunggu>60s=0
+PERF ATT=7.1 s  AJT=10.1 s  maxJ=25.7 s
+PERF throughput=63.0 org/jam  berhenti=118  jarak=129 lantai  motor=7.2%  pintu=13.2%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-1/mnt seed=3
+PERF rate=1/min lobby=0% seed=3 durasi=60 menit
+PERF penumpang=56 selesai=56
+PERF AWT=2.4 s  maxW=10.5 s  tunggu>60s=0
+PERF ATT=7.4 s  AJT=9.7 s  maxJ=16.7 s
+PERF throughput=56.0 org/jam  berhenti=107  jarak=121 lantai  motor=6.7%  pintu=12.0%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-2/mnt seed=1
+PERF rate=2/min lobby=0% seed=1 durasi=60 menit
+PERF penumpang=119 selesai=119
+PERF AWT=3.7 s  maxW=16.4 s  tunggu>60s=0
+PERF ATT=7.1 s  AJT=10.8 s  maxJ=30.1 s
+PERF throughput=119.0 org/jam  berhenti=216  jarak=249 lantai  motor=13.8%  pintu=24.1%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-2/mnt seed=2
+PERF rate=2/min lobby=0% seed=2 durasi=60 menit
+PERF penumpang=125 selesai=125
+PERF AWT=3.9 s  maxW=20.5 s  tunggu>60s=0
+PERF ATT=7.2 s  AJT=11.1 s  maxJ=26.7 s
+PERF throughput=125.0 org/jam  berhenti=217  jarak=244 lantai  motor=13.6%  pintu=24.5%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-2/mnt seed=3
+PERF rate=2/min lobby=0% seed=3 durasi=60 menit
+PERF penumpang=113 selesai=113
+PERF AWT=3.2 s  maxW=13.9 s  tunggu>60s=0
+PERF ATT=7.1 s  AJT=10.2 s  maxJ=21.1 s
+PERF throughput=113.0 org/jam  berhenti=205  jarak=223 lantai  motor=12.4%  pintu=22.9%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-4/mnt seed=1
+PERF rate=4/min lobby=0% seed=1 durasi=60 menit
+PERF penumpang=235 selesai=235
+PERF AWT=5.5 s  maxW=22.7 s  tunggu>60s=0
+PERF ATT=7.4 s  AJT=12.9 s  maxJ=31.6 s
+PERF throughput=235.0 org/jam  berhenti=368  jarak=428 lantai  motor=23.7%  pintu=41.3%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-4/mnt seed=2
+PERF rate=4/min lobby=0% seed=2 durasi=60 menit
+PERF penumpang=241 selesai=241
+PERF AWT=5.3 s  maxW=20.6 s  tunggu>60s=0
+PERF ATT=7.4 s  AJT=12.7 s  maxJ=31.6 s
+PERF throughput=241.0 org/jam  berhenti=360  jarak=420 lantai  motor=23.3%  pintu=40.8%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-4/mnt seed=3
+PERF rate=4/min lobby=0% seed=3 durasi=60 menit
+PERF penumpang=249 selesai=249
+PERF AWT=5.0 s  maxW=24.3 s  tunggu>60s=0
+PERF ATT=7.5 s  AJT=12.5 s  maxJ=32.6 s
+PERF throughput=249.0 org/jam  berhenti=364  jarak=415 lantai  motor=23.0%  pintu=41.5%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-6/mnt seed=1
+PERF rate=6/min lobby=0% seed=1 durasi=60 menit
+PERF penumpang=360 selesai=360
+PERF AWT=7.0 s  maxW=23.2 s  tunggu>60s=0
+PERF ATT=7.9 s  AJT=14.8 s  maxJ=35.6 s
+PERF throughput=360.0 org/jam  berhenti=450  jarak=518 lantai  motor=28.8%  pintu=52.3%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-6/mnt seed=2
+PERF rate=6/min lobby=0% seed=2 durasi=60 menit
+PERF penumpang=359 selesai=359
+PERF AWT=6.3 s  maxW=25.0 s  tunggu>60s=0
+PERF ATT=7.8 s  AJT=14.1 s  maxJ=33.2 s
+PERF throughput=359.0 org/jam  berhenti=450  jarak=526 lantai  motor=29.2%  pintu=52.2%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-6/mnt seed=3
+PERF rate=6/min lobby=0% seed=3 durasi=60 menit
+PERF penumpang=364 selesai=364
+PERF AWT=6.2 s  maxW=24.1 s  tunggu>60s=0
+PERF ATT=7.8 s  AJT=14.1 s  maxJ=36.5 s
+PERF throughput=364.0 org/jam  berhenti=447  jarak=514 lantai  motor=28.5%  pintu=51.2%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-10/mnt seed=1
+PERF rate=10/min lobby=0% seed=1 durasi=60 menit
+PERF penumpang=604 selesai=604
+PERF AWT=8.2 s  maxW=26.5 s  tunggu>60s=0
+PERF ATT=8.2 s  AJT=16.5 s  maxJ=36.5 s
+PERF throughput=604.0 org/jam  berhenti=520  jarak=581 lantai  motor=32.1%  pintu=61.2%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-10/mnt seed=2
+PERF rate=10/min lobby=0% seed=2 durasi=60 menit
+PERF penumpang=605 selesai=605
+PERF AWT=8.2 s  maxW=30.4 s  tunggu>60s=0
+PERF ATT=8.4 s  AJT=16.6 s  maxJ=38.7 s
+PERF throughput=605.0 org/jam  berhenti=509  jarak=558 lantai  motor=31.0%  pintu=62.6%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-10/mnt seed=3
+PERF rate=10/min lobby=0% seed=3 durasi=60 menit
+PERF penumpang=590 selesai=590
+PERF AWT=7.7 s  maxW=28.9 s  tunggu>60s=0
+PERF ATT=8.4 s  AJT=16.1 s  maxJ=38.3 s
+PERF throughput=590.0 org/jam  berhenti=508  jarak=556 lantai  motor=30.8%  pintu=60.4%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-15/mnt seed=1
+PERF rate=15/min lobby=0% seed=1 durasi=60 menit
+PERF penumpang=895 selesai=895
+PERF AWT=8.7 s  maxW=34.6 s  tunggu>60s=0
+PERF ATT=9.1 s  AJT=17.9 s  maxJ=42.6 s
+PERF throughput=895.0 org/jam  berhenti=521  jarak=548 lantai  motor=30.4%  pintu=66.3%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-15/mnt seed=2
+PERF rate=15/min lobby=0% seed=2 durasi=60 menit
+PERF penumpang=922 selesai=922
+PERF AWT=9.2 s  maxW=32.4 s  tunggu>60s=0
+PERF ATT=8.7 s  AJT=17.9 s  maxJ=44.2 s
+PERF throughput=922.0 org/jam  berhenti=520  jarak=554 lantai  motor=30.7%  pintu=65.7%
+PERF STATUS=OK semua penumpang terlayani
+### seragam-15/mnt seed=3
+PERF rate=15/min lobby=0% seed=3 durasi=60 menit
+PERF penumpang=913 selesai=913
+PERF AWT=8.9 s  maxW=26.2 s  tunggu>60s=0
+PERF ATT=8.8 s  AJT=17.7 s  maxJ=40.3 s
+PERF throughput=913.0 org/jam  berhenti=531  jarak=560 lantai  motor=30.9%  pintu=65.8%
+PERF STATUS=OK semua penumpang terlayani
+### upPeak70%-2/mnt seed=1
+PERF rate=2/min lobby=70% seed=1 durasi=60 menit
+PERF penumpang=119 selesai=119
+PERF AWT=4.0 s  maxW=22.4 s  tunggu>60s=0
+PERF ATT=7.4 s  AJT=11.4 s  maxJ=28.6 s
+PERF throughput=119.0 org/jam  berhenti=215  jarak=291 lantai  motor=16.2%  pintu=24.1%
+PERF STATUS=OK semua penumpang terlayani
+### upPeak70%-2/mnt seed=2
+PERF rate=2/min lobby=70% seed=2 durasi=60 menit
+PERF penumpang=125 selesai=125
+PERF AWT=4.0 s  maxW=22.2 s  tunggu>60s=0
+PERF ATT=7.5 s  AJT=11.6 s  maxJ=32.7 s
+PERF throughput=125.0 org/jam  berhenti=211  jarak=276 lantai  motor=15.3%  pintu=23.9%
+PERF STATUS=OK semua penumpang terlayani
+### upPeak70%-2/mnt seed=3
+PERF rate=2/min lobby=70% seed=3 durasi=60 menit
+PERF penumpang=113 selesai=113
+PERF AWT=3.7 s  maxW=14.6 s  tunggu>60s=0
+PERF ATT=7.3 s  AJT=10.9 s  maxJ=21.1 s
+PERF throughput=113.0 org/jam  berhenti=200  jarak=251 lantai  motor=13.9%  pintu=22.5%
+PERF STATUS=OK semua penumpang terlayani
+### upPeak70%-4/mnt seed=1
+PERF rate=4/min lobby=70% seed=1 durasi=60 menit
+PERF penumpang=235 selesai=235
+PERF AWT=4.4 s  maxW=22.2 s  tunggu>60s=0
+PERF ATT=8.2 s  AJT=12.6 s  maxJ=29.4 s
+PERF throughput=235.0 org/jam  berhenti=346  jarak=458 lantai  motor=25.3%  pintu=39.7%
+PERF STATUS=OK semua penumpang terlayani
+### upPeak70%-4/mnt seed=2
+PERF rate=4/min lobby=70% seed=2 durasi=60 menit
+PERF penumpang=241 selesai=241
+PERF AWT=4.3 s  maxW=20.5 s  tunggu>60s=0
+PERF ATT=8.4 s  AJT=12.7 s  maxJ=26.8 s
+PERF throughput=241.0 org/jam  berhenti=336  jarak=432 lantai  motor=23.9%  pintu=39.0%
+PERF STATUS=OK semua penumpang terlayani
+### upPeak70%-4/mnt seed=3
+PERF rate=4/min lobby=70% seed=3 durasi=60 menit
+PERF penumpang=249 selesai=249
+PERF AWT=4.5 s  maxW=19.5 s  tunggu>60s=0
+PERF ATT=8.2 s  AJT=12.7 s  maxJ=28.1 s
+PERF throughput=249.0 org/jam  berhenti=339  jarak=424 lantai  motor=23.5%  pintu=40.2%
+PERF STATUS=OK semua penumpang terlayani

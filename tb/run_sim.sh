@@ -22,5 +22,15 @@ for cfg in "tickdiv3 3 20261207" "tickdiv1 1 12345"; do
     [ -f tb/waves/tb_lift_core.vcd ] && mv -f tb/waves/tb_lift_core.vcd "tb/waves/tb_lift_core_$name.vcd"
 done
 
+# Wrapper FPGA Basys 3 (core + debounce + tick + 7-segment)
+echo "##### basys3 wrapper #####"
+FPGA="fpga/debounce.v fpga/tick_gen.v fpga/sevenseg_mux.v fpga/lift_basys3_top.v"
+if iverilog -g2005 -Wall -o tb/sim_basys3.vvp $SRC $FPGA tb/tb_lift_basys3.v; then
+    vvp -n tb/sim_basys3.vvp | tee tb/sim_basys3.log
+    grep -q '^TEST PASSED' tb/sim_basys3.log || failed=$((failed + 1))
+else
+    echo "COMPILE FAILED"; failed=$((failed + 1))
+fi
+
 if [ "$failed" -eq 0 ]; then echo "SEMUA SIMULASI PASSED"; exit 0
 else echo "$failed konfigurasi GAGAL"; exit 1; fi

@@ -3,6 +3,7 @@
 //
 //  State (Moore):
 //    S_IDLE       : diam, pintu tertutup, menunggu permintaan
+//                   (door_hold di sini membuka pintu di lantai sekarang)
 //    S_MOVE_UP    : motor naik selama TRAVEL_TICKS tick, lalu lantai + 1
 //    S_MOVE_DN    : motor turun selama TRAVEL_TICKS tick, lalu lantai - 1
 //    S_ARRIVE     : tiba di lantai, putuskan berhenti / lanjut (1 siklus)
@@ -73,6 +74,10 @@ module lift_ctrl #(
                 if (serve_here) begin
                     state_nxt = S_DOOR_OPEN;
                     dir_nxt   = eff_dir;
+                end else if (state == S_IDLE && door_hold) begin
+                    // tombol buka pintu saat lift diam: buka tanpa ubah arah
+                    // (tidak berlaku di ARRIVE agar lift yang lewat tidak berhenti)
+                    state_nxt = S_DOOR_OPEN;
                 end else if (go_ahead) begin
                     state_nxt = eff_dir ? S_MOVE_UP : S_MOVE_DN;
                     dir_nxt   = eff_dir;

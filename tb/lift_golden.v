@@ -20,6 +20,9 @@
 //     (diulang dari awal selama door_hold / tombol lantai ini ditekan),
 //     pintu menutup = CLOSE tick (kembali terbuka bila door_hold / tombol
 //     lantai ini). Setelah tiba ada 1 siklus keputusan (ARRIVE).
+//   * door_hold saat diam (IDLE) tanpa permintaan di lantai ini membuka
+//     pintu tanpa mengubah arah; door_hold tidak menghentikan lift yang
+//     sedang lewat (ARRIVE).
 // -----------------------------------------------------------------------------
 `timescale 1ns/1ps
 module lift_golden #(
@@ -116,6 +119,7 @@ module lift_golden #(
             case (st)
                 IDLE, ARRIVE: begin
                     if (serve)      begin n_st = OPEN; n_dr = eff; end
+                    else if (st == IDLE && door_hold) n_st = OPEN;
                     else if (ahead) begin n_st = eff ? UP : DOWN; n_dr = eff; end
                     else            n_st = IDLE;
                 end

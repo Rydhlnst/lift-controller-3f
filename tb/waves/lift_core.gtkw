@@ -1,0 +1,57 @@
+[*]
+[*] Tampilan sinyal GTKWave untuk tb_lift_core.
+[*] Buka dari root repo:  sh tb/view_waves.sh   (atau tb/view_waves.sh tickdiv1)
+[*]
+[timestart] 0
+[size] 1400 800
+[pos] -1 -1
+[treeopen] tb_lift_core.
+[sst_width] 220
+[signals_width] 200
+[sst_expanded] 1
+[sst_vpaned_height] 220
+@200
+-Clock & Reset
+@28
+tb_lift_core.clk
+tb_lift_core.rst_n
+tb_lift_core.tick
+@200
+-Masukan (tombol)
+@22
+tb_lift_core.car_call[2:0]
+tb_lift_core.hall_up[1:0]
+tb_lift_core.hall_dn[1:0]
+@28
+tb_lift_core.door_hold
+@200
+-FSM
+@2024
+^1 tb/waves/state_names.txt
+tb_lift_core.state_dbg[2:0]
+@24
+tb_lift_core.floor[1:0]
+@28
+tb_lift_core.dir_up
+@200
+-Aktuator
+@28
+tb_lift_core.motor_up
+tb_lift_core.motor_dn
+tb_lift_core.door_open
+tb_lift_core.door_closing
+@200
+-Lampu permintaan
+@22
+tb_lift_core.car_lamp[2:0]
+tb_lift_core.up_lamp[1:0]
+tb_lift_core.dn_lamp[1:0]
+@200
+-Internal (timer)
+@24
+tb_lift_core.dut.u_tmr.cnt[4:0]
+@28
+tb_lift_core.dut.tmr_done
+tb_lift_core.dut.tmr_clr
+[pattern_trace] 1
+[pattern_trace] 0
