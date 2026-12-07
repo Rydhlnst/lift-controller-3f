@@ -1,0 +1,21 @@
+# ---- Simulasi (Icarus Verilog) ----
+*.vvp
+# Waveform: hanya dilacak di tb/waves/
+*.vcd
+!tb/waves/*.vcd
+
+# ---- FPGA: artefak sintesis vendor ----
+# Bitstream final di-force-add: git add -f fpga/<nama>.bit
+fpga/**/*.bit
+fpga/**/*.jou
+fpga/**/*.log
+
+# ---- LibreLane: hasil run tidak dilacak, kecuali .gitkeep ----
+librelane/runs/*
+!librelane/runs/.gitkeep
+
+# ---- Editor / OS ----
+.vscode/
+.DS_Store
+Thumbs.db
+~$*.docx
