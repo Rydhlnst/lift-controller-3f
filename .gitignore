@@ -1,5 +1,6 @@
 # ---- Simulasi (Icarus Verilog) ----
 *.vvp
+tb/sim_*.log
 # Waveform: hanya dilacak di tb/waves/
 *.vcd
 !tb/waves/*.vcd
